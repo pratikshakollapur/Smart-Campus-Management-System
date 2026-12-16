@@ -4,3 +4,4 @@ numpy
 matplotlib
 plotly
 scikit-learn
+psycopg2-binary
